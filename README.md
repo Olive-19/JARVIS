@@ -8,7 +8,7 @@
 
 JARVIS (Just A Rather Very Intelligent System) is a Python-based voice assistant inspired by Iron Man. The assistant is designed to perform various everyday tasks using voice commands and artificial intelligence.
 
-It can recognize speech, respond with voice output, provide weather updates, fetch news headlines, play music, manage reminders and schedules, and answer general queries using Gemini AI integration.
+It can recognize speech, respond with voice output, provide weather updates, fetch news headlines, play music, and answer general queries using Gemini AI integration.
 
 This project combines concepts of automation, APIs, speech recognition, file handling, and AI to create an interactive desktop assistant experience.
 
