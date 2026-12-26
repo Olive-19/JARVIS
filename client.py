@@ -5,7 +5,7 @@ client = OpenAI(
 )
 
 completion = client.chat.completions.create(
-    model="got-3.5-turbo",
+    model="gpt-3.5-turbo",
     messages=[
         {"role": "system", "content": "You are a virtual assistant named JARVIS, skilled in general tasks like Alexa and Google Cloud."},
         {"role": "user", "content": "What is coding"}
