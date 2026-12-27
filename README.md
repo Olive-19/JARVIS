@@ -79,3 +79,8 @@ pip install SpeechRecognition pyttsx3 requests pygame openai google-genai gTTS p
 ```
 
 ---
+
+Feel free to fork the repository, add your own ridiculous features, or drop a star if you enjoyed the humour. 
+If you find a bug..... Well, it's not a bug Comrade. Its a established feature.
+
+---
